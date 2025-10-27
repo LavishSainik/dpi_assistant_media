@@ -1,0 +1,47 @@
+﻿Payments: 
+
+
+Payments infrastructure broadly covers two aspects: 
+
+
+1. P2P / P2M payments (this can also subsequently expand to bill payments, toll collection, tax collection through minimalist upgrades) 
+2. G2P or Social Benefit Payments 
+
+
+P2P / P2M payments 
+
+
+The difference between a typical digital fast payments system (FPS) and a digital public infrastructure approach to payments is actually just the one word given below really!) but it is a word that underlines key design choices and unlocks inclusive scale particularly in developing countries: 
+
+
+FPS are typically defined as instant, interoperable payments ie: you can transfer money immediately from your bank account to another bank account. DPI for payments adds a word: instant, INCLUSIVE, interoperable payments. 
+
+
+This means that merchants don’t need to procure expensive machines to accept digital payments, that individuals don’t need high value bank accounts with good credit scores, that there is no commission fee model which restricts low value transactions from the network. In a payments DPI, individuals can transact through any device (smart phones, feature phones and even no phones through biometric authentication!), transfer money between mobile wallets and bank accounts, and operate digitally at the cost of cash (i.e. zero cost!) 
+
+
+For countries that do have some wallets or a nascent fintech ecosystem, adopting an interoperable QR code specification can help mandate interoperability, ensure smaller agile players are able to build on top of foundational payment rails and that fair competition always secures user choice in the ecosystem. 
+
+
+Examples include PIX in Brazil and PromptPay in Thailand 
+
+
+G2P / Social benefits 
+
+
+In welfare states - which includes most countries in the global south - transfer of benefits is distributed across a variety of ministries at the central, state and local levels. However, all of them seem to face similar challenges of beneficiary management, bank account linking, preventing duplicates and leakages while ensuring last mile access. 
+
+
+One key aspect that often gets lost is user choice and user access accessibility -  can individuals choose where they would like to receive their benefits,  update their preferences from time to time and  ensure seamless access?  For the government, the cost of providing user choice is often the price of efficiency - frequent updates to records can endanger the stability of the whole system. 
+
+
+One easy DPI option is to build an ID-Account mapper which connects any unique identifier (such as a foundational ID, a functional ID or even a mobile number) to a choice of account (banks, mobile wallets etc.). 
+
+
+This fundamental rail is shared  by all ministries and departments issuing benefits, while allowing each to establish and run their own disbursement programs. 
+
+
+Citizens can now link any source account with their unique identifier, update it once to have it reflected across all programs where they are eligible, and receive benefits seamlessly. For governments, they retain choice of eligibility criteria and program management while streamlining the process of beneficiary-destination account matching to plug leakages, reduce ghost beneficiaries and prevent dead account transactions.
+
+
+Examples include Aadhaar Payment Bridge in India
